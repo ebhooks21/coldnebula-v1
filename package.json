@@ -1,0 +1,31 @@
+{
+  "name": "coldnebula",
+  "version": "0.0.1",
+  "description": "A space/crafting multi-player adventure game.",
+  "homepage": "https://github.com/ebhooks21/coldnebula-v1#readme",
+  "bugs": {
+    "url": "https://github.com/ebhooks21/coldnebula-v1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ebhooks21/coldnebula-v1.git"
+  },
+  "license": "ISC",
+  "author": "Eric Hooks",
+  "type": "module",
+  "main": "ColdNebula.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/ColdNebula.js",
+    "dev": "tsx watch src/ColdNebula.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
